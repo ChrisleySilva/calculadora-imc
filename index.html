@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Calculadora (IMC)</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <button type="button" id="mudarTema">Mudar Tema</button>
+
+        <div class="container">
+            <form action="#" id="formImc">
+                <h1>Calculadora <span>IMC</span></h1>
+                <label for="peso"
+                    >Peso:
+                    <input
+                        type="text"
+                        id="peso"
+                        name="peso"
+                        placeholder="Peso (ex.: 69,2)"
+                /></label>
+
+                <label for="altura"
+                    >Altura:
+                    <input
+                        type="text"
+                        id="altura"
+                        name="altura"
+                        placeholder="Altura (ex.: 1,70)"
+                /></label>
+
+                <button type="submit" id="btnCalcular">
+                    Calcular <span>IMC</span>
+                </button>
+            </form>
+        </div>
+        <script src="./index.js" type="module"></script>
+    </body>
+</html>
